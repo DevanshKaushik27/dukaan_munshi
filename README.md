@@ -2,8 +2,6 @@
 
 A voice-first udhaar (credit) ledger for kirana shopkeepers in India. Speak a command in **Hindi or English**, hear it read back, say "haan" (हाँ) or "yes" to confirm, and the customer's balance updates.
 
-Built for the Scaler x Wispr Flow "India Runs on Voice" hackathon. Theme: livelihoods and small business.
-
 **Live demo:** https://dukaanmunshi-public.vercel.app/ (open in Google Chrome for voice)
 
 ## Languages

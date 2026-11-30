@@ -12,7 +12,7 @@ Hindi (हिंदी) and English. Switch any time in Settings. The whole scre
 
 | Hindi | English |
 |---|---|
-| शर्मा जी को 200 का उधार | Add 200 credit to Sharma ji |
+| शर्मा जी को 200 का उधार | Sharma ji 200 credit  |
 | वर्मा जी ने ढाई सौ दिए (250) | Sharma ji paid 200 |
 | शर्मा जी का कितना बाकी है | Balance of Sharma ji |
 | आज का हिसाब | Today's summary |

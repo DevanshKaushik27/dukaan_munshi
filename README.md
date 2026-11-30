@@ -19,7 +19,8 @@ Hindi (हिंदी) and English. Switch any time in Settings. The whole scre
 | चीनी खत्म हो रही है | Sugar is finished |
 | पिछली एंट्री हटा दो | Undo the last entry |
 
-Also: say "Munshi ji" / "मुंशी जी" and the mic opens by itself (hands-free). Chrome asks for microphone permission the first time.
+Also: say "Munshi ji" / "मुंशी जी" and the mic opens by itself (hands-free). Chrome asks for microphone permission the first time. For this the pill like toggle button should be active.
+There is also another way if the user doesn't wants to keep the mic on all the time they could disable the pill like toggle button below the mic symbol. But when they want to record an entry this time they need to click the mic symbol and then speak to record the entry.
 
 ## Features
 
